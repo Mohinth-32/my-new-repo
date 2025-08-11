@@ -1,0 +1,83 @@
+
+.container{
+    width: 80%;
+    text-align: center;
+    margin: auto;
+}
+.dice-container{
+    display: flex;
+    justify-items: center;
+}
+
+.dice > p{
+  color:yellow;
+  font-size: 30px;
+  font-family: "Bungee", sans-serif;
+}
+.reload>button{
+  display: none;
+  margin-top: 30px;
+  padding: 0px 30px !important;
+  border: none;
+  border-radius: 15px;
+  background-color: gold;
+}
+.reload >button> p {
+  font-family: "Bungee", sans-serif;
+  color:rgb(129, 72, 72);
+}
+
+body{
+  color: rgb(55, 79, 187);
+  padding-top: 20px;
+  background-color:rgb(66, 173, 120);
+}
+h1{
+  color: rgb(70, 255, 14);
+  font-size:50px;
+}
+h2{
+  font-size:30px;
+}
+.dice{
+  width: 50%;
+}
+
+/*font css*/
+.orbitron-mohinth {
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+.bungee-regular {
+  font-family: "Bungee", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+  @media (max-width: 600px) {
+    h1,h2 {
+      font-size:2rem ;
+    }
+    .dice-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .reload>button{
+      display: block;
+    }
+    .dice>p{
+      font-size: 20px;
+    }
+    img{
+      height: 100px;
+    }
+  }
+div{
+  display: grid;
+  justify-items: center;
+}
+.trophy-icon{
+  vertical-align: middle;
+}
